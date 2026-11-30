@@ -25,10 +25,11 @@
 
 <body>
   <h1>
-    FIDO Convenience MDS Explorer <a href="https://fidoalliance.org/specs/mds/fido-convenience-metadata-service-v1.0-ps-20250521.html#sctn-convenience-details" target="_blank" rel="noreferrer">📖</a>
+    FIDO Convenience MDS Explorer <a href="https://fidoalliance.org/specs/mds/fido-convenience-metadata-service-v1.0-ps-20250521.html#sctn-convenience-details" 
+    target="_blank" rel="noreferrer" title="View specification">📖</a>
     <span class="smaller"> - See <a href="./">Full MDS</a></span>
     <span id="about">
-      <a href="https://github.com/opotonniee/fido-mds-explorer">
+      <a href="https://github.com/opotonniee/fido-mds-explorer" title="View source code on GitHub" target="_blank" rel="noreferrer">
         <img src="img/github-mark.svg" alt="github icon" class="icon">
       </a>
     </span>
@@ -37,11 +38,14 @@
   <div id="mds-loading">Loading...</div>
   <div id="mds-error" class="error" hidden>
     <h2>Error</h2>
-    Failed to load the metadata :(
+    ❗ Failed to load the metadata 🥺
   </div>
 
   <div id="mds" hidden>
-    <span class="last-update"><span class="hide-if-small">Convenience data </span>#<span id="serial"></span> from <a href="https://github.com/opotonniee/fido-mds-explorer/commits/main/js/convenience-metadata.json"><span id="last-cmds-update-date">??</span></a></span>
+    <span class="last-update"><span class="hide-if-small">Convenience data </span>#<span id="serial"></span> 
+    from <a href="https://github.com/opotonniee/fido-mds-explorer/commits/main/js/convenience-metadata.json" title="View commit history">
+      <span id="last-cmds-update-date">??</span>
+    </a></span>
     <h2><span id="table-size"></span>
       authenticators
       <button id="reset-table" type="button" aria-label="Reset table filters and columns" title="Reset table filters and columns">
