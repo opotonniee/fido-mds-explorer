@@ -74,7 +74,7 @@ function stringify(obj) {
 
       // Icon
       if (["icon", "iconDark", "providerLogoLight", "providerLogoDark"].includes(key)) {
-        val = imageTag(obj[key]);
+        val = imageTag(obj[key], key.replace(/([a-z])([A-Z])/g, '$1 $2'));
 
       // Certificates
       } else if (key == "attestationRootCertificates") {

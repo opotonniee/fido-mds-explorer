@@ -6,17 +6,17 @@ function type(obj) {
   return Object.prototype.toString.call(obj).match(/.* (.*)\]/)[1];
 }
 
-function imageTag(src) {
-  return src ? "<img src='" + src + "'>" : "";
+function imageTag(src, alt) {
+  return src ? "<img src='" + src + "' alt='" + (alt || "logo") + "'>" : "";
 }
 
 function imageFormatter(cell/*, formatterParams, onRendered*/) {
   cell.getElement().classList.add("img");
-  return imageTag(cell.getValue());
+  return imageTag(cell.getValue(), cell.getField().replace(/([a-z])([A-Z])/g, '$1 $2'));
 }
 function darkImageFormatter(cell/*, formatterParams, onRendered*/) {
   cell.getElement().classList.add("img", "dark");
-  return imageTag(cell.getValue());
+  return imageTag(cell.getValue(), cell.getField().replace(/([a-z])([A-Z])/g, '$1 $2'));
 }
 
 

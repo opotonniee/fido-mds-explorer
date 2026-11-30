@@ -76,6 +76,7 @@ class CustomTable {
       if (column.sorter) {
         const sortIcon = document.createElement('span');
         sortIcon.className = 'sort-indicator';
+        sortIcon.setAttribute('aria-label', 'Sort column');
         sortIcon.addEventListener('click', () => this.sort(column.field, column.sortFunc));
         this.updateSortIndicator(sortIcon, column.field, column.sorter);
         titleContainer.appendChild(sortIcon);
@@ -84,7 +85,7 @@ class CustomTable {
       if (column.isHidable) {
         const hideIcon = document.createElement('span');
         hideIcon.className = 'hide-column-icon';
-        hideIcon.title = 'Hide this column';
+        hideIcon.setAttribute('aria-label', 'Hide this column');
         hideIcon.textContent = '⊘';
         hideIcon.addEventListener('click', (event) => {
           event.stopPropagation();
@@ -533,6 +534,8 @@ class CustomTable {
             getValue: () => cellValue,
             getData: () => rowData,
             getElement: () => td,
+            getTitle: () => column.title,
+            getField: () => column.field,
             getFilter: () => this.getFilter(column.field)
           };
           td.innerHTML = column.formatter(mockCell);

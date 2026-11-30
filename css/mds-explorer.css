@@ -15,7 +15,7 @@ h1 {
   width: 100%;
   margin: -15px 0 0 -15px;
   padding: 15px;
-  background-color: lightsteelblue;
+  background-color: #cadaef;
   border-bottom: 1px solid black;
   box-shadow: 0 2px 2px 1px #888;
 }
@@ -24,7 +24,7 @@ h2 {
   width: 100%;
   margin: 10px 0 10px -5px;
   padding: 5px;
-  background-color: lightgray;
+  background-color: #f0f0f0;
   border-bottom: 1px solid black;
   border-top: 1px solid rgb(186, 186, 186);
   box-shadow: 0 2px 2px 1px #888;
@@ -46,11 +46,11 @@ h2 {
 }
 
 #reset-table:hover {
-  color: #0783bd;
+  color: #005c87;
 }
 
 #reset-table:focus-visible {
-  outline: 2px solid #0783bd;
+  outline: 2px solid #005c87;
   outline-offset: 2px;
 }
 
@@ -88,7 +88,7 @@ h2 {
 }
 
 .clickable, a {
-  color: #0783bd;
+  color: #005c87;
   cursor: pointer;
   font-weight: bold;
   text-decoration: none;
