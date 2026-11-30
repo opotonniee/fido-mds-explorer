@@ -218,6 +218,7 @@ class CustomTable {
       select.className = 'filter-select';
       select.dataset.field = column.field;
       select.dataset.filterKey = inputConfig.key;
+      select.setAttribute('aria-label', inputConfig.key);
 
       const allOption = document.createElement('option');
       allOption.value = '';
