@@ -236,6 +236,7 @@ class CustomTable {
 
       select.addEventListener('change', () => {
         this.setFilter(column.field, this.getFilterValues(column.field, wrapper.parentElement), column.headerFilterFunc, column.headerFilterNormalize);
+        select.setAttribute('aria-label', `${inputConfig.key}: ${select.options[select.selectedIndex].text}`);
       });
 
       wrapper.appendChild(select);
@@ -248,6 +249,7 @@ class CustomTable {
     input.dataset.field = column.field;
     input.dataset.filterKey = inputConfig.key;
     input.className = 'filter-input';
+    input.setAttribute('aria-label', inputConfig.key);
 
     const clearBtn = document.createElement('button');
     clearBtn.className = 'filter-clear-btn';
