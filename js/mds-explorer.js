@@ -1,5 +1,6 @@
 'use strict';
-/* globals x509, type, imageFormatter, darkImageFormatter, imageTag, e, newE, onReady, statEvent, CustomTable, fetchJson, LAST_MDS_UPDATE, vendors */
+/* globals x509, type, imageFormatter, darkImageFormatter, imageTag, e, newE, onReady, statEvent, dottedCamelCaseToWords, 
+   CustomTable, fetchJson, LAST_MDS_UPDATE, vendors */
 
 let table;
 let cert;
@@ -74,7 +75,7 @@ function stringify(obj) {
 
       // Icon
       if (["icon", "iconDark", "providerLogoLight", "providerLogoDark"].includes(key)) {
-        val = imageTag(obj[key], key.replace(/([a-z])([A-Z])/g, '$1 $2'));
+        val = imageTag(obj[key], dottedCamelCaseToWords(key));
 
       // Certificates
       } else if (key == "attestationRootCertificates") {

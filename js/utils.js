@@ -6,17 +6,21 @@ function type(obj) {
   return Object.prototype.toString.call(obj).match(/.* (.*)\]/)[1];
 }
 
+function dottedCamelCaseToWords(str) {
+  return str.replace(/([a-z])([A-Z])/g, '$1 $2').replace(/[\._-]/g, ' ');
+}
+
 function imageTag(src, alt) {
   return src ? "<img src='" + src + "' alt='" + (alt || "logo") + "'>" : "";
 }
 
 function imageFormatter(cell/*, formatterParams, onRendered*/) {
   cell.getElement().classList.add("img");
-  return imageTag(cell.getValue(), cell.getField().replace(/([a-z])([A-Z])/g, '$1 $2'));
+  return imageTag(cell.getValue(), dottedCamelCaseToWords(cell.getField()));
 }
 function darkImageFormatter(cell/*, formatterParams, onRendered*/) {
   cell.getElement().classList.add("img", "dark");
-  return imageTag(cell.getValue(), cell.getField().replace(/([a-z])([A-Z])/g, '$1 $2'));
+  return imageTag(cell.getValue(), dottedCamelCaseToWords(cell.getField()));
 }
 
 
