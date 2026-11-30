@@ -25,63 +25,68 @@
     }
   </script>
   <script data-goatcounter="https://fido-mds-explorer.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+  <script src="js/last-mds-update.js" defer></script>
+  <script src="js/vendors.js" defer></script>
+  <script src="js/custom-table.js" defer></script>
+  <script src="js/utils.js" defer></script>
+  <script src="js/mds-explorer.js" defer></script>
 </head>
 
 <body>
-  <h1>
-    FIDO MDS Explorer <a href="https://fidoalliance.org/specs/mds/fido-metadata-statement-v3.1.1-ps-20260105.html#sctn-md-keys" 
-    target="_blank" rel="noreferrer" title="View specification">📖</a>
-    <span class="smaller">- See <a href="./convenience.html">Convenience MDS</a></span>
-    <span id="about">
-      <a href="https://github.com/opotonniee/fido-mds-explorer" title="View source code on GitHub" target="_blank" rel="noreferrer">
-        <img src="img/github-mark.svg" alt="github icon" class="icon">
-      </a>
-    </span>
-  </h1>
+  <header>
+    <h1>
+      FIDO MDS Explorer <a href="https://fidoalliance.org/specs/mds/fido-metadata-statement-v3.1.1-ps-20260105.html#sctn-md-keys" 
+      target="_blank" rel="noreferrer" title="View specification">📖</a>
+      <span class="smaller">- See <a href="./convenience.html">Convenience MDS</a></span>
+      <span id="about">
+        <a href="https://github.com/opotonniee/fido-mds-explorer" title="View source code on GitHub" target="_blank" rel="noreferrer">
+          <img src="img/github-mark.svg" alt="github icon" class="icon">
+        </a>
+      </span>
+    </h1>
+  </header>
 
-  <div id="mds-loading">Loading...</div>
-  <div id="mds-error" class="error" hidden>
-    <h2>Error</h2>
-    ❗ Failed to load the metadata 🥺
-  </div>
+  <main>
+    <div id="mds-loading">Loading...</div>
+    <div id="mds-error" class="error" hidden>
+      <h2>Error</h2>
+      ❗ Failed to load the metadata 🥺
+    </div>
 
-  <div id="mds" hidden>
-    <span class="last-update"><span class="hide-if-small">MDS data </span>#<span id="serial"></span> from
-      <a href="https://github.com/opotonniee/fido-mds-explorer/commits/main/js/mds.js" title="View commit history">
-        <span id="last-update-date">??</span>
-      </a></span>
-    <h2><span id="table-size"></span> authenticators <span class="smaller">- Columns:</span>
-      <select id="shown-columns" title="Select columns to show in the table" aria-label="Select columns to show in the table">
-        <option value="few">Few</option>
-        <option value="all">All</option>
-      </select>
-      <button id="reset-table" type="button" aria-label="Reset table filters and columns" title="Reset table filters and columns">
-        <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24">
-          <path d="M4 5h16l-6.5 7.5v5l-3 1.8v-6.8L4 5Z" />
-          <path d="m3 3 18 18" />
-        </svg>
-      </button>
-    </h2>
+    <div id="mds" hidden>
+      <span class="last-update"><span class="hide-if-small">MDS data </span>#<span id="serial"></span> from
+        <a href="https://github.com/opotonniee/fido-mds-explorer/commits/main/js/mds.js" title="View commit history">
+          <span id="last-update-date">??</span>
+        </a></span>
+      <h2><span id="table-size"></span> authenticators <span class="smaller">- Columns:</span>
+        <select id="shown-columns" title="Select columns to show in the table"
+          aria-label="Select columns to show in the table">
+          <option value="few">Few</option>
+          <option value="all">All</option>
+        </select>
+        <button id="reset-table" type="button" aria-label="Reset table filters and columns"
+          title="Reset table filters and columns">
+          <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24">
+            <path d="M4 5h16l-6.5 7.5v5l-3 1.8v-6.8L4 5Z" />
+            <path d="m3 3 18 18" />
+          </svg>
+        </button>
+      </h2>
 
-    <div id="mds-table"></div>
-    <div class="table-footer"><span></span> - This site is not affiliated to FIDO Alliance</div>
+      <div id="mds-table"></div>
 
-  </div>
+      <div class="table-footer"><span></span> - This site is not affiliated to FIDO Alliance</div>
 
-  <div id="authr" hidden>
-    <h3>
-      <span id="authr-close" class="clickable">⬅ BACK</span>
-    </h3>
-    <h2 id="authr-name">tbd</h2>
-    <div id="authr-json"></div>
-  </div>
+    </div>
 
-  <footer></footer>
+    <div id="authr" hidden>
+      <h3>
+        <span id="authr-close" class="clickable">⬅ BACK</span>
+      </h3>
+      <h2 id="authr-name">tbd</h2>
+      <div id="authr-json"></div>
+    </div>
 
-  <script src="js/last-mds-update.js"></script>
-  <script src="js/vendors.js"></script>
-  <script src="js/custom-table.js"></script>
-  <script src="js/utils.js"></script>
-  <script src="js/mds-explorer.js"></script>
+  </main>
 </body>
 </html>
