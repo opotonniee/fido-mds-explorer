@@ -1,7 +1,7 @@
 {
   "legalHeader": "Retrieval and use of this BLOB indicates acceptance of the appropriate agreement located at https://fidoalliance.org/metadata/metadata-legal-terms/",
-  "no": 303,
-  "nextUpdate": "2026-12-01",
+  "no": 304,
+  "nextUpdate": "2027-01-01",
   "entries": [
     {
       "aaguid": "0b4f3699-4016-4fa5-8e32-9948e0dce59c",
@@ -791,11 +791,11 @@
         "upv": [
           {
             "major": 1,
-            "minor": 0
+            "minor": 1
           },
           {
             "major": 1,
-            "minor": 1
+            "minor": 0
           }
         ],
         "authenticationAlgorithms": [
@@ -1460,11 +1460,11 @@
         "upv": [
           {
             "major": 1,
-            "minor": 0
+            "minor": 1
           },
           {
             "major": 1,
-            "minor": 1
+            "minor": 0
           }
         ],
         "authenticationAlgorithms": [
@@ -1474,8 +1474,8 @@
           "cose"
         ],
         "attestationTypes": [
-          "basic_full",
-          "basic_surrogate"
+          "basic_surrogate",
+          "basic_full"
         ],
         "userVerificationDetails": [
           [
@@ -1557,11 +1557,11 @@
         "upv": [
           {
             "major": 1,
-            "minor": 1
+            "minor": 0
           },
           {
             "major": 1,
-            "minor": 0
+            "minor": 1
           }
         ],
         "authenticationAlgorithms": [
@@ -1923,8 +1923,8 @@
         ],
         "authenticationAlgorithms": [
           "secp384r1_ecdsa_sha384_raw",
-          "secp256r1_ecdsa_sha256_raw",
-          "ed25519_eddsa_sha512_raw"
+          "ed25519_eddsa_sha512_raw",
+          "secp256r1_ecdsa_sha256_raw"
         ],
         "publicKeyAlgAndEncodings": [
           "cose"
@@ -2126,11 +2126,11 @@
         "upv": [
           {
             "major": 1,
-            "minor": 1
+            "minor": 2
           },
           {
             "major": 1,
-            "minor": 2
+            "minor": 1
           }
         ],
         "authenticationAlgorithms": [
@@ -2354,11 +2354,11 @@
         "upv": [
           {
             "major": 1,
-            "minor": 1
+            "minor": 0
           },
           {
             "major": 1,
-            "minor": 0
+            "minor": 1
           }
         ],
         "authenticationAlgorithms": [
@@ -2752,11 +2752,11 @@
         "upv": [
           {
             "major": 1,
-            "minor": 1
+            "minor": 0
           },
           {
             "major": 1,
-            "minor": 0
+            "minor": 1
           }
         ],
         "authenticationAlgorithms": [
@@ -3356,8 +3356,8 @@
           "secp256r1_ecdsa_sha256_raw"
         ],
         "publicKeyAlgAndEncodings": [
-          "cose",
-          "ecc_x962_raw"
+          "ecc_x962_raw",
+          "cose"
         ],
         "attestationTypes": [
           "basic_surrogate"
@@ -3563,8 +3563,8 @@
           }
         ],
         "authenticationAlgorithms": [
-          "secp256r1_ecdsa_sha256_raw",
-          "ed25519_eddsa_sha512_raw"
+          "ed25519_eddsa_sha512_raw",
+          "secp256r1_ecdsa_sha256_raw"
         ],
         "publicKeyAlgAndEncodings": [
           "cose"
@@ -3822,8 +3822,8 @@
           "rsassa_pss_sha256_raw"
         ],
         "publicKeyAlgAndEncodings": [
-          "ecc_x962_raw",
-          "cose"
+          "cose",
+          "ecc_x962_raw"
         ],
         "attestationTypes": [
           "basic_full"
@@ -5679,8 +5679,8 @@
           }
         ],
         "authenticationAlgorithms": [
-          "secp256r1_ecdsa_sha256_raw",
-          "ed25519_eddsa_sha512_raw"
+          "ed25519_eddsa_sha512_raw",
+          "secp256r1_ecdsa_sha256_raw"
         ],
         "publicKeyAlgAndEncodings": [
           "cose"
@@ -5819,9 +5819,9 @@
           }
         ],
         "authenticationAlgorithms": [
-          "secp384r1_ecdsa_sha384_raw",
           "ed25519_eddsa_sha512_raw",
-          "secp256r1_ecdsa_sha256_raw"
+          "secp256r1_ecdsa_sha256_raw",
+          "secp384r1_ecdsa_sha384_raw"
         ],
         "publicKeyAlgAndEncodings": [
           "cose"
@@ -6769,9 +6769,9 @@
           }
         ],
         "authenticationAlgorithms": [
-          "secp256r1_ecdsa_sha256_raw",
+          "secp384r1_ecdsa_sha384_raw",
           "ed25519_eddsa_sha512_raw",
-          "secp384r1_ecdsa_sha384_raw"
+          "secp256r1_ecdsa_sha256_raw"
         ],
         "publicKeyAlgAndEncodings": [
           "cose"
@@ -6931,9 +6931,9 @@
           }
         ],
         "authenticationAlgorithms": [
+          "secp256r1_ecdsa_sha256_raw",
           "secp384r1_ecdsa_sha384_raw",
-          "ed25519_eddsa_sha512_raw",
-          "secp256r1_ecdsa_sha256_raw"
+          "ed25519_eddsa_sha512_raw"
         ],
         "publicKeyAlgAndEncodings": [
           "cose"
@@ -7762,11 +7762,11 @@
         "upv": [
           {
             "major": 1,
-            "minor": 0
+            "minor": 2
           },
           {
             "major": 1,
-            "minor": 2
+            "minor": 0
           }
         ],
         "authenticationAlgorithms": [
@@ -9228,11 +9228,11 @@
         "upv": [
           {
             "major": 1,
-            "minor": 1
+            "minor": 0
           },
           {
             "major": 1,
-            "minor": 0
+            "minor": 1
           }
         ],
         "authenticationAlgorithms": [
@@ -10167,11 +10167,11 @@
         "upv": [
           {
             "major": 1,
-            "minor": 1
+            "minor": 0
           },
           {
             "major": 1,
-            "minor": 0
+            "minor": 1
           }
         ],
         "authenticationAlgorithms": [
@@ -10670,11 +10670,11 @@
         "upv": [
           {
             "major": 1,
-            "minor": 0
+            "minor": 1
           },
           {
             "major": 1,
-            "minor": 1
+            "minor": 0
           }
         ],
         "authenticationAlgorithms": [
@@ -12071,15 +12071,15 @@
         "upv": [
           {
             "major": 1,
+            "minor": 1
+          },
+          {
+            "major": 1,
             "minor": 3
           },
           {
             "major": 1,
             "minor": 0
-          },
-          {
-            "major": 1,
-            "minor": 1
           }
         ],
         "authenticationAlgorithms": [
@@ -13319,11 +13319,11 @@
         "upv": [
           {
             "major": 1,
-            "minor": 1
+            "minor": 0
           },
           {
             "major": 1,
-            "minor": 0
+            "minor": 1
           }
         ],
         "authenticationAlgorithms": [
@@ -13696,8 +13696,8 @@
           "secp256r1_ecdsa_sha256_raw"
         ],
         "publicKeyAlgAndEncodings": [
-          "cose",
-          "ecc_x962_raw"
+          "ecc_x962_raw",
+          "cose"
         ],
         "attestationTypes": [
           "basic_full"
@@ -15011,11 +15011,11 @@
         "upv": [
           {
             "major": 1,
-            "minor": 1
+            "minor": 0
           },
           {
             "major": 1,
-            "minor": 0
+            "minor": 1
           }
         ],
         "authenticationAlgorithms": [
@@ -18090,11 +18090,11 @@
         "upv": [
           {
             "major": 1,
-            "minor": 0
+            "minor": 1
           },
           {
             "major": 1,
-            "minor": 1
+            "minor": 0
           }
         ],
         "authenticationAlgorithms": [
@@ -56176,7 +56176,7 @@
         "friendlyNames": {
           "en-US": "KeePassPasskey"
         },
-        "description": "Passkey provider for Windows that stores passkeys in KeePass databases",
+        "description": "KeePassPasskey: Passkey provider for Windows that stores passkeys in KeePass databases",
         "authenticatorVersion": 1,
         "protocolFamily": "fido2",
         "schema": 3,
@@ -56200,6 +56200,8 @@
         ],
         "tcDisplay": [],
         "attestationRootCertificates": [],
+        "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZlcnNpb249IjEuMiIgYmFzZVByb2ZpbGU9InRpbnktcHMiIHZpZXdCb3g9IjAgMCAxMjggMTI4Ij48dGl0bGU+S2VlUGFzc1Bhc3NrZXk8L3RpdGxlPjxwb2x5Z29uIHBvaW50cz0iMTI2LDY0IDk1LDEwIDMzLDEwIDIsNjQgMzMsMTE4IDk1LDExOCIgZmlsbD0iI2YwZWNmZiIgc3Ryb2tlPSIjYzBhOGYwIiBzdHJva2Utd2lkdGg9IjIiLz48cG9seWdvbiBwb2ludHM9IjExNiw2NCA5MCwxOSAzOCwxOSAxMiw2NCAzOCwxMDkgOTAsMTA5IiBmaWxsPSIjZTZkZWZmIi8+PGNpcmNsZSBjeD0iNjQiIGN5PSI0NiIgcj0iMTUiIGZpbGw9IiNlNmRlZmYiIHN0cm9rZT0iIzFhMDg0OCIgc3Ryb2tlLXdpZHRoPSI1Ii8+PGNpcmNsZSBjeD0iNjQiIGN5PSI0NiIgcj0iNCIgZmlsbD0iIzFhMDg0OCIvPjxyZWN0IHg9IjYyIiB5PSI1OSIgd2lkdGg9IjUiIGhlaWdodD0iMzQiIHJ4PSIxLjUiIGZpbGw9IiMxYTA4NDgiLz48cmVjdCB4PSI1MyIgeT0iNjgiIHdpZHRoPSI5IiBoZWlnaHQ9IjUiIHJ4PSIxLjUiIGZpbGw9IiMxYTA4NDgiLz48cmVjdCB4PSI1MyIgeT0iODAiIHdpZHRoPSI5IiBoZWlnaHQ9IjUiIHJ4PSIxLjUiIGZpbGw9IiMxYTA4NDgiLz48Y2lyY2xlIGN4PSI1MyIgY3k9IjcwIiByPSIzLjUiIGZpbGw9IiM4MDIwZDAiLz48Y2lyY2xlIGN4PSI1MyIgY3k9IjgyIiByPSIzLjUiIGZpbGw9IiM4MDIwZDAiLz48Y2lyY2xlIGN4PSI2NCIgY3k9IjQ2IiByPSI0IiBmaWxsPSIjODAyMGQwIi8+PGNpcmNsZSBjeD0iNjQiIGN5PSI5MiIgcj0iMyIgZmlsbD0iIzgwMjBkMCIvPjxsaW5lIHgxPSI1MyIgeTE9IjcwIiB4Mj0iNDIiIHkyPSI3MCIgc3Ryb2tlPSIjODAyMGQwIiBzdHJva2Utd2lkdGg9IjEuMiIgc3Ryb2tlLW9wYWNpdHk9IjAuNiIvPjxsaW5lIHgxPSI1MyIgeTE9IjgyIiB4Mj0iNDAiIHkyPSI4MiIgc3Ryb2tlPSIjODAyMGQwIiBzdHJva2Utd2lkdGg9IjEuMiIgc3Ryb2tlLW9wYWNpdHk9IjAuNiIvPjwvc3ZnPgo=",
+        "iconDark": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZlcnNpb249IjEuMiIgYmFzZVByb2ZpbGU9InRpbnktcHMiIHZpZXdCb3g9IjAgMCAxMjggMTI4Ij48dGl0bGU+S2VlUGFzc1Bhc3NrZXk8L3RpdGxlPjxwb2x5Z29uIHBvaW50cz0iMTI2LDY0IDk1LDEwIDMzLDEwIDIsNjQgMzMsMTE4IDk1LDExOCIgZmlsbD0iIzFhMDg0OCIgc3Ryb2tlPSIjMmUxMjgwIiBzdHJva2Utd2lkdGg9IjIiLz48cG9seWdvbiBwb2ludHM9IjExNiw2NCA5MCwxOSAzOCwxOSAxMiw2NCAzOCwxMDkgOTAsMTA5IiBmaWxsPSIjMjAwZTVjIi8+PGNpcmNsZSBjeD0iNjQiIGN5PSI0NiIgcj0iMTUiIGZpbGw9IiMyMDBlNWMiIHN0cm9rZT0iI2MwYjBmOCIgc3Ryb2tlLXdpZHRoPSI1Ii8+PGNpcmNsZSBjeD0iNjQiIGN5PSI0NiIgcj0iNCIgZmlsbD0iI2MwYjBmOCIvPjxyZWN0IHg9IjYyIiB5PSI1OSIgd2lkdGg9IjUiIGhlaWdodD0iMzQiIHJ4PSIxLjUiIGZpbGw9IiNjMGIwZjgiLz48cmVjdCB4PSI1MyIgeT0iNjgiIHdpZHRoPSI5IiBoZWlnaHQ9IjUiIHJ4PSIxLjUiIGZpbGw9IiNjMGIwZjgiLz48cmVjdCB4PSI1MyIgeT0iODAiIHdpZHRoPSI5IiBoZWlnaHQ9IjUiIHJ4PSIxLjUiIGZpbGw9IiNjMGIwZjgiLz48Y2lyY2xlIGN4PSI1MyIgY3k9IjcwIiByPSIzLjUiIGZpbGw9IiNiMDQwZjgiLz48Y2lyY2xlIGN4PSI1MyIgY3k9IjgyIiByPSIzLjUiIGZpbGw9IiNiMDQwZjgiLz48Y2lyY2xlIGN4PSI2NCIgY3k9IjQ2IiByPSI0IiBmaWxsPSIjYjA0MGY4Ii8+PGNpcmNsZSBjeD0iNjQiIGN5PSI5MiIgcj0iMyIgZmlsbD0iI2IwNDBmOCIvPjxsaW5lIHgxPSI1MyIgeTE9IjcwIiB4Mj0iNDIiIHkyPSI3MCIgc3Ryb2tlPSIjYjA0MGY4IiBzdHJva2Utd2lkdGg9IjEuMiIgc3Ryb2tlLW9wYWNpdHk9IjAuNSIvPjxsaW5lIHgxPSI1MyIgeTE9IjgyIiB4Mj0iNDAiIHkyPSI4MiIgc3Ryb2tlPSIjYjA0MGY4IiBzdHJva2Utd2lkdGg9IjEuMiIgc3Ryb2tlLW9wYWNpdHk9IjAuNSIvPjwvc3ZnPgo=",
         "providerLogoLight": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZlcnNpb249IjEuMiIgYmFzZVByb2ZpbGU9InRpbnktcHMiIHZpZXdCb3g9IjAgMCAxMjggMTI4Ij48dGl0bGU+S2VlUGFzc1Bhc3NrZXk8L3RpdGxlPjxwb2x5Z29uIHBvaW50cz0iMTI2LDY0IDk1LDEwIDMzLDEwIDIsNjQgMzMsMTE4IDk1LDExOCIgZmlsbD0iI2YwZWNmZiIgc3Ryb2tlPSIjYzBhOGYwIiBzdHJva2Utd2lkdGg9IjIiLz48cG9seWdvbiBwb2ludHM9IjExNiw2NCA5MCwxOSAzOCwxOSAxMiw2NCAzOCwxMDkgOTAsMTA5IiBmaWxsPSIjZTZkZWZmIi8+PGNpcmNsZSBjeD0iNjQiIGN5PSI0NiIgcj0iMTUiIGZpbGw9IiNlNmRlZmYiIHN0cm9rZT0iIzFhMDg0OCIgc3Ryb2tlLXdpZHRoPSI1Ii8+PGNpcmNsZSBjeD0iNjQiIGN5PSI0NiIgcj0iNCIgZmlsbD0iIzFhMDg0OCIvPjxyZWN0IHg9IjYyIiB5PSI1OSIgd2lkdGg9IjUiIGhlaWdodD0iMzQiIHJ4PSIxLjUiIGZpbGw9IiMxYTA4NDgiLz48cmVjdCB4PSI1MyIgeT0iNjgiIHdpZHRoPSI5IiBoZWlnaHQ9IjUiIHJ4PSIxLjUiIGZpbGw9IiMxYTA4NDgiLz48cmVjdCB4PSI1MyIgeT0iODAiIHdpZHRoPSI5IiBoZWlnaHQ9IjUiIHJ4PSIxLjUiIGZpbGw9IiMxYTA4NDgiLz48Y2lyY2xlIGN4PSI1MyIgY3k9IjcwIiByPSIzLjUiIGZpbGw9IiM4MDIwZDAiLz48Y2lyY2xlIGN4PSI1MyIgY3k9IjgyIiByPSIzLjUiIGZpbGw9IiM4MDIwZDAiLz48Y2lyY2xlIGN4PSI2NCIgY3k9IjQ2IiByPSI0IiBmaWxsPSIjODAyMGQwIi8+PGNpcmNsZSBjeD0iNjQiIGN5PSI5MiIgcj0iMyIgZmlsbD0iIzgwMjBkMCIvPjxsaW5lIHgxPSI1MyIgeTE9IjcwIiB4Mj0iNDIiIHkyPSI3MCIgc3Ryb2tlPSIjODAyMGQwIiBzdHJva2Utd2lkdGg9IjEuMiIgc3Ryb2tlLW9wYWNpdHk9IjAuNiIvPjxsaW5lIHgxPSI1MyIgeTE9IjgyIiB4Mj0iNDAiIHkyPSI4MiIgc3Ryb2tlPSIjODAyMGQwIiBzdHJva2Utd2lkdGg9IjEuMiIgc3Ryb2tlLW9wYWNpdHk9IjAuNiIvPjwvc3ZnPg==",
         "providerLogoDark": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZlcnNpb249IjEuMiIgYmFzZVByb2ZpbGU9InRpbnktcHMiIHZpZXdCb3g9IjAgMCAxMjggMTI4Ij48dGl0bGU+S2VlUGFzc1Bhc3NrZXk8L3RpdGxlPjxwb2x5Z29uIHBvaW50cz0iMTI2LDY0IDk1LDEwIDMzLDEwIDIsNjQgMzMsMTE4IDk1LDExOCIgZmlsbD0iIzFhMDg0OCIgc3Ryb2tlPSIjMmUxMjgwIiBzdHJva2Utd2lkdGg9IjIiLz48cG9seWdvbiBwb2ludHM9IjExNiw2NCA5MCwxOSAzOCwxOSAxMiw2NCAzOCwxMDkgOTAsMTA5IiBmaWxsPSIjMjAwZTVjIi8+PGNpcmNsZSBjeD0iNjQiIGN5PSI0NiIgcj0iMTUiIGZpbGw9IiMyMDBlNWMiIHN0cm9rZT0iI2MwYjBmOCIgc3Ryb2tlLXdpZHRoPSI1Ii8+PGNpcmNsZSBjeD0iNjQiIGN5PSI0NiIgcj0iNCIgZmlsbD0iI2MwYjBmOCIvPjxyZWN0IHg9IjYyIiB5PSI1OSIgd2lkdGg9IjUiIGhlaWdodD0iMzQiIHJ4PSIxLjUiIGZpbGw9IiNjMGIwZjgiLz48cmVjdCB4PSI1MyIgeT0iNjgiIHdpZHRoPSI5IiBoZWlnaHQ9IjUiIHJ4PSIxLjUiIGZpbGw9IiNjMGIwZjgiLz48cmVjdCB4PSI1MyIgeT0iODAiIHdpZHRoPSI5IiBoZWlnaHQ9IjUiIHJ4PSIxLjUiIGZpbGw9IiNjMGIwZjgiLz48Y2lyY2xlIGN4PSI1MyIgY3k9IjcwIiByPSIzLjUiIGZpbGw9IiNiMDQwZjgiLz48Y2lyY2xlIGN4PSI1MyIgY3k9IjgyIiByPSIzLjUiIGZpbGw9IiNiMDQwZjgiLz48Y2lyY2xlIGN4PSI2NCIgY3k9IjQ2IiByPSI0IiBmaWxsPSIjYjA0MGY4Ii8+PGNpcmNsZSBjeD0iNjQiIGN5PSI5MiIgcj0iMyIgZmlsbD0iI2IwNDBmOCIvPjxsaW5lIHgxPSI1MyIgeTE9IjcwIiB4Mj0iNDIiIHkyPSI3MCIgc3Ryb2tlPSIjYjA0MGY4IiBzdHJva2Utd2lkdGg9IjEuMiIgc3Ryb2tlLW9wYWNpdHk9IjAuNSIvPjxsaW5lIHgxPSI1MyIgeTE9IjgyIiB4Mj0iNDAiIHkyPSI4MiIgc3Ryb2tlPSIjYjA0MGY4IiBzdHJva2Utd2lkdGg9IjEuMiIgc3Ryb2tlLW9wYWNpdHk9IjAuNSIvPjwvc3ZnPg==",
         "multiDeviceCredentialSupport": "implicit"
