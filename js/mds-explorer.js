@@ -101,12 +101,17 @@ function stringify(obj) {
 }
 
 
+function authrName(metadataStatement) {
+  return metadataStatement.friendlyNames?.["en-US"] || metadataStatement.description;
+}
+
 function showAuthr(json, statSource) {
+  const name = authrName(json.metadataStatement);
   e("#mds").hidden = true;
   e("#authr").hidden = false;
-  e("#authr-name").innerText = json.metadataStatement.description;
-  statEvent(json.metadataStatement.description, statSource);
-  document.title = json.metadataStatement.description;
+  e("#authr-name").innerText = name;
+  statEvent(name, statSource);
+  document.title = name;
   e("#authr-json").innerHTML = stringify(json);
   for (let item of document.querySelectorAll(".cpy")) {
     item.addEventListener("click",(event) => {
@@ -223,6 +228,7 @@ onReady(async () => {
     kprots = [],
     algos = [];
   for (let e of mdsJson.entries) {
+    Object.defineProperty(e, "name", { value: authrName(e.metadataStatement) });
     for (let s of e.statusReports) {
       if (s.status && !statuses.includes(s.status)) {
         statuses.push(s.status);
@@ -299,7 +305,7 @@ onReady(async () => {
     columns: [
       {
         title: "Name",
-        field: "metadataStatement.description",
+        field: "name",
         sorter: true,
         headerFilter: true,
         headerFilterNormalize: CustomTable.trimLower,
