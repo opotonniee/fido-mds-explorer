@@ -1,6 +1,6 @@
 {
   "legalHeader": "Retrieval and use of this BLOB indicates acceptance of the appropriate agreement located at https://fidoalliance.org/metadata/metadata-legal-terms/",
-  "no": 309,
+  "no": 310,
   "nextUpdate": "2027-01-01",
   "entries": [
     {
@@ -170,8 +170,8 @@
         ],
         "authenticationAlgorithms": [
           "secp256k1_ecdsa_sha256_raw",
-          "secp256r1_ecdsa_sha256_raw",
-          "ed25519_eddsa_sha512_raw"
+          "ed25519_eddsa_sha512_raw",
+          "secp256r1_ecdsa_sha256_raw"
         ],
         "publicKeyAlgAndEncodings": [
           "cose"
@@ -1312,8 +1312,8 @@
         ],
         "authenticationAlgorithms": [
           "secp384r1_ecdsa_sha384_raw",
-          "ed25519_eddsa_sha512_raw",
-          "secp256r1_ecdsa_sha256_raw"
+          "secp256r1_ecdsa_sha256_raw",
+          "ed25519_eddsa_sha512_raw"
         ],
         "publicKeyAlgAndEncodings": [
           "cose"
@@ -49082,7 +49082,7 @@
         "friendlyNames": {
           "en-US": "Keyholm"
         },
-        "description": "Single-device passkeys on secure hardware for Android, using both the secure element and the TEE.",
+        "description": "Keyholm - single-device passkeys on secure hardware for Android, using both the secure element and the TEE.",
         "authenticatorVersion": 1,
         "protocolFamily": "fido2",
         "schema": 3,
