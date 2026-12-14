@@ -66,8 +66,8 @@ jobs:
           if [ "$(git status -s js/mds.json | xargs)" != "" ]
           then
             echo "MDS updated"
-            cat js/mds-prev.json | jq -r ".entries[].metadataStatement.description" > prev.authrs
-            cat js/mds.json | jq -r ".entries[].metadataStatement.description" > new.authrs
+            cat js/mds-prev.json | jq -r '.entries[].metadataStatement | .friendlyNames["en-US"] // .description' > prev.authrs
+            cat js/mds.json | jq -r '.entries[].metadataStatement | .friendlyNames["en-US"] // .description' > new.authrs
             MSG="MDS updated $(diff -U0 prev.authrs new.authrs | sed '1,2d' | sed '/^@@ /d' | sed 's+\"+ +g')"
             echo "const LAST_MDS_UPDATE = '$(date --utc --rfc-2822)';" > js/last-mds-update.js
             git config --local user.email "github-actions[bot]@users.noreply.github.com"
