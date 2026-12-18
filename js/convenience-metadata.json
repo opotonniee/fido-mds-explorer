@@ -1,5 +1,5 @@
 {
-  "no": 310,
+  "no": 311,
   "6f706c75-7366-6964-6f2d-70732d303031": {
     "friendlyNames": {
       "en-US": "OPPO FIDO2 Authenticator"
@@ -1247,24 +1247,24 @@
   "0ea242b4-43c4-4a1b-8b17-dd6d0b6baec6": {
     "friendlyNames": {
       "ar-AE": "مدير كلمات مرور Keeper",
-      "zh-CN": "Keeper 密码管理程序",
-      "en-US": "Keeper Password Manager",
       "el-GR": "πρόγραμμα διαχείρισης κωδικών πρόσβασης Keeper",
+      "en-US": "Keeper Password Manager",
+      "zh-CN": "Keeper 密码管理程序",
       "fr-FR": "Gestionnaire de mots de passe Keeper",
       "de-DE": "Keeper Passwort-Manager",
       "ro-RO": "Keeper - Instrument de gestionare a parolelor",
-      "es-ES": "Gestor de contraseñas Keeper",
-      "it-IT": "Gestione password con Keeper",
-      "ko-KR": "Keeper 패스워드 매니저",
       "nl-NL": "Keeper-wachtwoordbeheerder",
-      "ru-RU": "Приложение Keeper для управления паролями",
+      "ko-KR": "Keeper 패스워드 매니저",
+      "it-IT": "Gestione password con Keeper",
+      "es-ES": "Gestor de contraseñas Keeper",
       "zh-TW": "Keeper 密碼管理員",
+      "ru-RU": "Приложение Keeper для управления паролями",
       "pl-PL": "Menedżer haseł Keeper",
       "pt-PT": "Gestor de Palavras-passe Keeper",
-      "sk-SK": "Správca hesiel Keeper",
-      "pt-BR": "Gerenciador de senhas Keeper",
       "he-IL": "מנהל הסיסמאות של Keeper",
-      "ja-JP": "Keeper パスワードマネージャー"
+      "pt-BR": "Gerenciador de senhas Keeper",
+      "ja-JP": "Keeper パスワードマネージャー",
+      "sk-SK": "Správca hesiel Keeper"
     },
     "icon": "data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjIiIGJhc2VQcm9maWxlPSJ0aW55LXBzIiB3aWR0aD0iMjU2IiBoZWlnaHQ9IjI1NiIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjx0aXRsZT5LZWVwZXIgUGFzc3dvcmQgTWFuYWdlcjwvdGl0bGU+PGc+PGNpcmNsZSBjeD0iMTIiIGN5PSIxMiIgcj0iMTIiIGZpbGw9IndoaXRlIi8+PHBhdGggZD0iTTIyIDEyQzIyIDE3LjUyMjggMTcuNTIyOCAyMiAxMiAyMkM2LjQ3NzE1IDIyIDIgMTcuNTIyOCAyIDEyQzIgNi40NzcxNSA2LjQ3NzE1IDIgMTIgMkMxNy41MjI4IDIgMjIgNi40NzcxNSAyMiAxMloiIGZpbGw9ImJsYWNrIi8+PHBhdGggZD0iTTEwLjEyMTggMy4yNzMyNUgxMS42NjY2VjkuNTE1MjdIMTQuODU3NUwxOC42OTYgNi40NjMxN0wxOS42NjA3IDcuNjY4MjFMMTUuMzk4OSAxMS4wNTY0SDEwLjEyMThWMy4yNzMyNVoiIGZpbGw9IiNGRkM3MDAiLz48cGF0aCBkPSJNMTMuMTQzOCAzLjQ4MzY2TDE0LjY4ODcgMy44NzY5NFY2LjAzNDkyTDE2LjQxNzMgNC42MTgxMUwxNy43MDA4IDUuNTYwOTdMMTQuNDA3IDguMjYwMTNMMTMuMTQzOCA4LjI1MzQxVjMuNDgzNjZaIiBmaWxsPSIjRkZDNzAwIi8+PHBhdGggZD0iTTQuMDM4NyAxNS4wODQ5TDUuNTgzNTQgMTYuMzk1OFY3LjgxNDI3TDQuMDM4NyA5LjIyNzcyVjE1LjA4NDlaIiBmaWxsPSIjRkZDNzAwIi8+PHBhdGggZD0iTTguNjEyNTcgMTguMjQxMUw3LjA2NjA0IDE5LjU4MDZWNC40OTQ4NUw4LjYxMjU3IDUuODM0MzRWMTguMjQxMVoiIGZpbGw9IiNGRkM3MDAiLz48cGF0aCBkPSJNMTQuNjg4NyAxOC4xMTc0TDE2LjQxNzMgMTkuNTM0MkwxNy43MDA4IDE4LjU4OTdMMTQuNDA3IDE1Ljg5MjJMMTMuMTQzOCAxNS44OTg5VjIwLjY2ODdMMTQuNjg4NyAyMC4yNzU0VjE4LjExNzRaIiBmaWxsPSIjRkZDNzAwIi8+PHBhdGggZD0iTTE4LjY5NiAxNy40Nzg2TDE0Ljg1NzUgMTQuNDI0OEgxMS42NjY2VjIwLjY2NjhIMTAuMTIxOFYxMi44ODUzSDE1LjM5ODlMMTkuNjYwNyAxNi4yNzM1TDE4LjY5NiAxNy40Nzg2WiIgZmlsbD0iI0ZGQzcwMCIvPjxwYXRoIGQ9Ik0xNi43Mzc2IDExLjk3MDZMMTkuODk4MSAxNC41NzA2TDIwLjg4MyAxMy4zODIzTDE5LjE2NjEgMTEuOTcwNkwyMC44ODMgMTAuNTU4OEwxOS44OTgxIDkuMzcwNTZMMTYuNzM3NiAxMS45NzA2WiIgZmlsbD0iI0ZGQzcwMCIvPjwvZz48L3N2Zz4=",
     "iconDark": "data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjIiIGJhc2VQcm9maWxlPSJ0aW55LXBzIiB3aWR0aD0iMjU2IiBoZWlnaHQ9IjI1NiIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjx0aXRsZT5LZWVwZXIgUGFzc3dvcmQgTWFuYWdlcjwvdGl0bGU+PGc+PGNpcmNsZSBjeD0iMTIiIGN5PSIxMiIgcj0iMTIiIGZpbGw9IndoaXRlIi8+PHBhdGggZD0iTTIyIDEyQzIyIDE3LjUyMjggMTcuNTIyOCAyMiAxMiAyMkM2LjQ3NzE1IDIyIDIgMTcuNTIyOCAyIDEyQzIgNi40NzcxNSA2LjQ3NzE1IDIgMTIgMkMxNy41MjI4IDIgMjIgNi40NzcxNSAyMiAxMloiIGZpbGw9ImJsYWNrIi8+PHBhdGggZD0iTTEwLjEyMTggMy4yNzMyNUgxMS42NjY2VjkuNTE1MjdIMTQuODU3NUwxOC42OTYgNi40NjMxN0wxOS42NjA3IDcuNjY4MjFMMTUuMzk4OSAxMS4wNTY0SDEwLjEyMThWMy4yNzMyNVoiIGZpbGw9IiNGRkM3MDAiLz48cGF0aCBkPSJNMTMuMTQzOCAzLjQ4MzY2TDE0LjY4ODcgMy44NzY5NFY2LjAzNDkyTDE2LjQxNzMgNC42MTgxMUwxNy43MDA4IDUuNTYwOTdMMTQuNDA3IDguMjYwMTNMMTMuMTQzOCA4LjI1MzQxVjMuNDgzNjZaIiBmaWxsPSIjRkZDNzAwIi8+PHBhdGggZD0iTTQuMDM4NyAxNS4wODQ5TDUuNTgzNTQgMTYuMzk1OFY3LjgxNDI3TDQuMDM4NyA5LjIyNzcyVjE1LjA4NDlaIiBmaWxsPSIjRkZDNzAwIi8+PHBhdGggZD0iTTguNjEyNTcgMTguMjQxMUw3LjA2NjA0IDE5LjU4MDZWNC40OTQ4NUw4LjYxMjU3IDUuODM0MzRWMTguMjQxMVoiIGZpbGw9IiNGRkM3MDAiLz48cGF0aCBkPSJNMTQuNjg4NyAxOC4xMTc0TDE2LjQxNzMgMTkuNTM0MkwxNy43MDA4IDE4LjU4OTdMMTQuNDA3IDE1Ljg5MjJMMTMuMTQzOCAxNS44OTg5VjIwLjY2ODdMMTQuNjg4NyAyMC4yNzU0VjE4LjExNzRaIiBmaWxsPSIjRkZDNzAwIi8+PHBhdGggZD0iTTE4LjY5NiAxNy40Nzg2TDE0Ljg1NzUgMTQuNDI0OEgxMS42NjY2VjIwLjY2NjhIMTAuMTIxOFYxMi44ODUzSDE1LjM5ODlMMTkuNjYwNyAxNi4yNzM1TDE4LjY5NiAxNy40Nzg2WiIgZmlsbD0iI0ZGQzcwMCIvPjxwYXRoIGQ9Ik0xNi43Mzc2IDExLjk3MDZMMTkuODk4MSAxNC41NzA2TDIwLjg4MyAxMy4zODIzTDE5LjE2NjEgMTEuOTcwNkwyMC44ODMgMTAuNTU4OEwxOS44OTgxIDkuMzcwNTZMMTYuNzM3NiAxMS45NzA2WiIgZmlsbD0iI0ZGQzcwMCIvPjwvZz48L3N2Zz4=",
@@ -2313,8 +2313,8 @@
   },
   "8caf7e7b-6c8b-46a9-b36b-5d04740d7463": {
     "friendlyNames": {
-      "de-DE": "cryptovision ePasslet Suite FIDO Authenticator",
-      "en-US": "cryptovision ePasslet Suite FIDO Authenticator"
+      "en-US": "cryptovision ePasslet Suite FIDO Authenticator",
+      "de-DE": "cryptovision ePasslet Suite FIDO Authenticator"
     },
     "icon": "data:image/png;base64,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"
   },
