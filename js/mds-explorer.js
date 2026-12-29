@@ -56,7 +56,7 @@ function stringify(obj) {
     return "<span>undefined</span>";
   } else  if (type(obj) === "Null") {
     return "<span>null</span>";
-  } else if (type(obj) === "Number") {
+  } else if (type(obj) === "Number" || type(obj) === "Boolean") {
     return obj;
   } else if (type(obj) === "String") {
     return '"' + obj + '"';
